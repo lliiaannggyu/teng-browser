@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 下载引擎把文件写在 filesDir/downloads，用 FileProvider 交给其他应用打开 -->
+    <files-path name="downloads" path="downloads/" />
+    <files-path name="files" path="." />
+    <!-- 内置文件管理器要能把「对外可见目录」(Android/data/<pkg>/files) 里的文件交出去 -->
+    <external-files-path name="ext_files" path="." />
+    <!-- /sdcard 根：下载到内部存储的文件都从这里取 -->
+    <external-path name="sdcard" path="." />
+    <!--
+        /sdcard 是指向 /storage/emulated/0 的软链，File 的 canonicalPath 可能落到
+        external-path 匹配不到的形态，用 root-path 兜底。
+        应用已申请 MANAGE_EXTERNAL_STORAGE，这里放开根目录是功能需要；
+        必须放在最后：FileProvider 按顺序匹配第一个命中的 root。
+    -->
+    <root-path name="root" path="." />
+</paths>

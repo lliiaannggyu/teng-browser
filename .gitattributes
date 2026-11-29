@@ -1,0 +1,14 @@
+# 统一换行符：shell / python 必须 LF，否则在 Linux / macOS 上跑不起来
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.kts text eol=lf
+*.kt text eol=lf
+*.bat text eol=crlf
+
+# 二进制文件不要做换行转换
+*.jar binary
+*.png binary
+*.webp binary
+*.mp4 binary
+*.jks binary

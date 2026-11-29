@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoom Test</title>
+<style>body{font:16px sans-serif;padding:16px;margin:0;background:#fff;color:#111}
+#edge{position:fixed;left:0;top:0;width:16px;height:100%;background:#e11;z-index:9}</style></head>
+<body>
+<div id="edge"></div>
+<h2>资源嗅探测试</h2>
+<p>这段文字下面有一个隐藏的视频地址，页面上看不到任何链接。</p>
+<p><a href="/media/visible.pdf">visible.pdf</a></p>
+<script>
+  var PLAYER_CONFIG = { hls: "https://example.com/hidden/secret-playlist.m3u8" };
+  fetch('/media/hidden-video.mp4').catch(function(){});
+</script>
+<div style="height:1200px">滚动区域</div>
+<div id="dbg" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#000;color:#0f0;font:13px monospace;padding:4px;z-index:99"></div>
+<script>
+function dbg(){var b=document.body;document.getElementById('dbg').textContent=
+ 'sx='+Math.round(window.scrollX)+' sy='+Math.round(window.scrollY)+' iw='+window.innerWidth+' bw='+b.clientWidth+' z='+(window.__twZoom||1);}
+window.addEventListener('scroll',dbg,{passive:true});window.addEventListener('resize',dbg);setInterval(dbg,700);dbg();
+</script>
+</body></html>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="accent">#4FC3F7</color>
+    <color name="bar">#121212</color>
+    <color name="field">#222222</color>
+    <color name="field_stroke">#3D3D3D</color>
+    <color name="text_secondary">#B0B0B0</color>
+</resources>

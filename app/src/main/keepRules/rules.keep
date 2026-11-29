@@ -1,0 +1,7 @@
+# R8 已在 app/build.gradle.kts 的 release 构建中开启。
+# GeckoView 通过反射与 native 绑定调用自身类，必须整体保留，避免引擎混淆后失效。
+-keep class org.mozilla.geckoview.** { *; }
+-dontwarn org.mozilla.geckoview.**
+
+# 保留行号便于排查崩溃（体积影响极小）。
+-keepattributes SourceFile,LineNumberTable

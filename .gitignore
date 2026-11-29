@@ -1,0 +1,34 @@
+# ---- 签名密钥：绝不入库（放在私密仓库 teng-browser-secrets）----
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# ---- 构建产物 ----
+/build
+/app/build
+/app/release
+/captures
+.externalNativeBuild
+.cxx
+
+# ---- Gradle / IDE ----
+.gradle
+.kotlin
+*.iml
+.idea/
+local.properties
+.DS_Store
+
+# ---- 开发期临时文件 ----
+.tmp/
+.tmpgv/
+avd-backup/
+hs_err_pid*.log
+replay_pid*.log
+
+# ---- 本地截图与工作记录（只留在本机）----
+/*.png
+.workbuddy/
+.workbuddy-ai/

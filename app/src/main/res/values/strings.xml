@@ -1,0 +1,205 @@
+<resources>
+    <string name="app_name">TENG浏览器</string>
+
+    <string name="address_hint">网址或搜索</string>
+    <string name="voice_prompt">说出网址或搜索词</string>
+    <string name="voice_unavailable">此手表不支持语音输入</string>
+    <string name="no_network">没有网络连接，请检查 Wi-Fi 或 LTE</string>
+    <string name="load_failed">加载失败（错误码 %1$s）</string>
+    <string name="retry">重试</string>
+
+    <string name="tab_bookmark">收藏</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_settings">设置</string>
+    <string name="empty_bookmark">还没有收藏</string>
+    <string name="empty_history">还没有历史</string>
+    <string name="history_cleared">历史已清空</string>
+
+    <string name="menu_reload">刷新</string>
+    <string name="menu_desktop">桌面模式</string>
+    <string name="menu_copy">复制网址</string>
+    <string name="menu_share">分享链接</string>
+    <string name="menu_top">回到顶部</string>
+    <string name="menu_forward">前进</string>
+    <string name="menu_history">历史记录</string>
+    <string name="menu_bookmark">书签</string>
+    <string name="menu_bookmark_add">添加书签</string>
+    <string name="menu_clear_history">清空历史</string>
+    <string name="menu_voice">语音输入</string>
+    <string name="bookmark_added">已添加书签</string>
+    <string name="bookmark_removed">已移除书签</string>
+
+    <string name="desktop_on">已切换桌面模式</string>
+    <string name="desktop_off">已切换移动模式</string>
+    <string name="mode_phone">手机</string>
+    <string name="mode_pc">PC</string>
+
+    <string name="crown_scroll">表冠滚动</string>
+    <string name="crown_zoom">表冠缩放</string>
+    <string name="theme_header">主题色</string>
+    <string name="theme_default">默认</string>
+    <string name="custom_color">自定义</string>
+    <string name="url_copied">网址已复制</string>
+    <string name="share">分享到</string>
+
+    <string name="cd_voice">语音输入</string>
+    <string name="cd_go">打开网址</string>
+    <string name="cd_back">后退</string>
+    <string name="cd_forward">前进</string>
+    <string name="cd_home">主页</string>
+    <string name="cd_menu">更多</string>
+
+    <!-- 下载与资源嗅探 -->
+    <string name="downloads">下载管理</string>
+    <string name="sniff_resources">嗅探资源</string>
+    <string name="sniffing">嗅探中…</string>
+    <string name="sniff_empty">未发现可下载资源</string>
+    <string name="sniff_found">发现 %1$d 个资源</string>
+    <string name="download_started">开始下载</string>
+    <string name="download_empty">暂无下载任务</string>
+    <string name="download_pause">暂停</string>
+    <string name="download_resume">继续</string>
+    <string name="download_cancel">取消</string>
+    <string name="download_retry">重试</string>
+    <string name="download_done">已完成</string>
+    <string name="download_failed">失败</string>
+    <string name="download_paused">已暂停</string>
+    <string name="download_running">下载中</string>
+    <string name="cd_download">下载</string>
+
+    <!-- 多标签页 / 隐身 -->
+    <string name="tabs">页面</string>
+    <string name="tab_new">新建页面</string>
+    <string name="tab_delete_title">删除这个页面？</string>
+    <string name="tab_delete_desc">页面内容和它的浏览记录都会被关闭</string>
+    <string name="delete">删除</string>
+    <string name="cancel">取消</string>
+    <string name="incognito">隐身</string>
+    <string name="incognito_on">隐身模式已开启</string>
+    <string name="incognito_off">已退出隐身模式</string>
+    <string name="incognito_on_short">开</string>
+    <string name="incognito_off_short">关</string>
+    <string name="cd_incognito">隐身模式</string>
+    <string name="cd_tabs">页面管理</string>
+
+    <!-- 网页工具：主页 / 查找 / 保存 / 源码 / 看图 / 阅读 -->
+    <string name="menu_home">主页</string>
+    <string name="cd_home_page">回到应用主页</string>
+    <string name="cd_find">页内查找</string>
+    <string name="find_in_page">页内查找</string>
+    <string name="find_hint">查找文本</string>
+    <string name="find_prev">上一个</string>
+    <string name="find_next">下一个</string>
+    <string name="find_close">关闭</string>
+    <string name="find_count">%1$d/%2$d</string>
+    <string name="find_none">没有匹配</string>
+    <string name="save_page">保存网页</string>
+    <string name="save_page_saving">正在保存…</string>
+    <string name="save_page_done">已保存到「下载 · 网页」</string>
+    <string name="save_page_failed">保存失败</string>
+    <string name="view_source">页面源码</string>
+    <string name="source_loading">正在读取源码…</string>
+    <string name="source_copy">复制</string>
+    <string name="source_copied">源码已复制</string>
+    <string name="image_mode">看图模式</string>
+    <string name="image_empty">页面里没有找到图片</string>
+    <string name="image_open_tab">新页面打开</string>
+    <string name="reader_mode">阅读模式</string>
+    <string name="reader_loading">正在提取正文…</string>
+
+    <!-- 下载页 -->
+    <string name="downloads_page">下载</string>
+    <string name="tab_files">文件</string>
+    <string name="tab_pages">网页</string>
+    <string name="empty_files">还没有下载文件</string>
+    <string name="empty_pages">还没有保存的网页</string>
+    <string name="file_open_none">没有能打开这个文件的应用</string>
+    <string name="file_missing">文件不存在</string>
+    <string name="delete_file_title">删除这个文件？</string>
+    <string name="delete_file_desc">本地文件会被移除，无法恢复</string>
+    <string name="delete_page_title">删除这个网页？</string>
+    <string name="delete_page_desc">保存的快照会被移除</string>
+    <string name="deleted">已删除</string>
+    <string name="saved_at">%1$d KB</string>
+
+    <!-- 脚本管理 -->
+    <string name="scripts">脚本管理</string>
+    <string name="script_add">添加脚本</string>
+    <string name="script_add_url">链接下载</string>
+    <string name="script_add_file">文件导入</string>
+    <string name="script_add_text">文本导入</string>
+    <string name="script_url_hint">脚本链接（.js / .user.js）</string>
+    <string name="script_name_hint">名称（可留空）</string>
+    <string name="script_code_hint">粘贴脚本代码</string>
+    <string name="script_enable">启用</string>
+    <string name="script_disable">停止</string>
+    <string name="script_on">运行中</string>
+    <string name="script_off">已停止</string>
+    <string name="script_added">脚本已添加</string>
+    <string name="script_failed">添加失败</string>
+    <string name="script_fetching">正在下载脚本…</string>
+    <string name="script_empty">还没有脚本，可以从链接、文件或文本添加</string>
+    <string name="script_delete_title">删除这个脚本？</string>
+    <string name="add">添加</string>
+    <string name="done">完成</string>
+
+    <!-- 搜索引擎 -->
+    <string name="search_engine">搜索引擎</string>
+    <string name="engine_current">当前：%1$s</string>
+    <string name="engine_add">添加引擎</string>
+    <string name="engine_name_hint">名称（可留空）</string>
+    <string name="engine_url_hint">搜索地址，{q} 表示关键词</string>
+    <string name="engine_restore">恢复预置</string>
+    <string name="engine_restored">已恢复预置引擎</string>
+    <string name="engine_switched">已切换到 %1$s</string>
+    <string name="engine_added">已添加 %1$s</string>
+    <string name="engine_add_failed">地址无效，请填完整搜索地址</string>
+    <string name="engine_delete_title">删除这个引擎？</string>
+    <string name="engine_builtin">预置</string>
+    <string name="engine_custom">自定义</string>
+    <string name="engine_quick_hint">长按放大镜可快速切换</string>
+
+    <!-- 内核包（独立导入的 Gecko 原生库） -->
+    <string name="kernel">内核</string>
+    <string name="kernel_state_on">内核：已导入</string>
+    <string name="kernel_state_off">内核：未导入</string>
+    <string name="kernel_title">需要导入内核</string>
+    <string name="kernel_hint">浏览器本体不含网页引擎。请选择内核包（kernel.apk）导入，安装完成后会自动重启。</string>
+    <string name="kernel_import">导入内核包</string>
+    <string name="kernel_import_local">导入已放入的 kernel.apk</string>
+    <string name="kernel_reimport">重新导入内核</string>
+    <string name="kernel_installing">正在安装内核…</string>
+    <string name="kernel_confirm">请在系统弹窗中确认安装</string>
+    <string name="kernel_installed">内核已就绪，即将重启</string>
+    <string name="kernel_ready">内核已就绪</string>
+    <string name="kernel_start">启动浏览器</string>
+    <string name="kernel_note">内核包与本应用同包名、同签名，导入后由系统解包到应用自身目录；不导入则无法打开网页。</string>
+    <string name="kernel_outdated">内核版本过旧（缺少资源包 omni.ja），请重新导入新的内核包</string>
+    <string name="cd_kernel">内核管理</string>
+
+    <!-- 内置文件管理器（Wear OS 没有系统文件管理器） -->
+    <string name="file_manager">文件管理</string>
+    <string name="file_pick_kernel">选择内核包</string>
+    <string name="file_pick_script">选择脚本文件</string>
+    <string name="file_pick_kernel_hint">找到内核包（kernel.apk）后点一下就开始导入</string>
+    <string name="file_pick_script_hint">点一下 .js 或 .txt 文件即可导入为脚本</string>
+    <string name="file_pick_wrong">文件类型不对，请重新选择</string>
+    <string name="file_root_download">下载文件</string>
+    <string name="file_root_app">应用私有目录</string>
+    <string name="file_root_ext">对外可见目录</string>
+    <string name="file_root_sdcard">内部存储</string>
+    <string name="file_empty">这个文件夹是空的</string>
+    <string name="file_up">上一级</string>
+    <string name="file_open">打开</string>
+    <string name="file_grant">授予访问存储权限</string>
+    <string name="file_grant_hint">没有「所有文件访问」权限，内部存储里的内容读不到。可以先去系统设置里授权。</string>
+    <string name="file_grant_failed">这个系统没有提供授权入口，只能浏览应用目录</string>
+    <string name="file_open_failed">没有应用能打开这个文件</string>
+    <string name="file_delete_title">删除</string>
+    <string name="file_dir">文件夹</string>
+    <string name="file_import_kernel">导入为内核包</string>
+    <string name="file_import_script">导入为脚本</string>
+    <string name="file_script_done">脚本已导入</string>
+    <string name="file_script_failed">读取脚本失败</string>
+    <string name="cd_file_manager">文件管理</string>
+</resources>
